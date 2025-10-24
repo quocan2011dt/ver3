@@ -1,0 +1,117 @@
+/* 🌐 Import font từ Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* 🌈 Tổng thể */
+body {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f8fb;
+  color: #222;
+  margin: 0;
+}
+
+/* 🧭 Thanh bên */
+.sidebar {
+  width: 220px;
+  background: #2C7BE5;
+  color: #fff;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #fff;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* 📄 Nội dung chính */
+.main {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+/* 🧩 Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* 🔘 Nút */
+button {
+  margin-top: 10px;
+  background: #2C7BE5;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1b5bbf;
+}
+
+/*✏️ Ô nhập liệu */
+input[type="text"], input[type="email"], input[type="password"],
+textarea, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin: 5px 0 10px;
+}
+
+/* 📋 Bảng */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th, table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background: #2C7BE5;
+  color: white;
+}
+
+/* 📱 Mobile friendly */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .main {
+    margin-left: 0;
+    padding: 10px;
+  }
+  .card {
+    padding: 15px;
+  }
+}
